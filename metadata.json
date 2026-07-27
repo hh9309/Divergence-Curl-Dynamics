@@ -1,0 +1,6 @@
+{
+  "name": "矢量场流体动力学智能全景工作台",
+  "description": "集微观探针探测、宏观高斯/斯托克斯定理区域演示、符号计算流线流动模拟、AI场诊断、报告导出及物理场开放共享于一体的智能流体动力学全景工作台",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
